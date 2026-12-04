@@ -9,7 +9,7 @@ import streamlit as st
 
 st.set_page_config(page_title="J&J Express wait times", page_icon="🛒")
 
-DB_FILE = "jj_market_express.duckdb"
+DB_FILE = "jj_market_express_updated.duckdb"
 
 
 # ---------- load once ----------
