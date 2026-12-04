@@ -6,8 +6,6 @@ import joblib
 import pandas as pd
 import plotly.express as px
 import streamlit as st
-import os
-st.write(os.listdir('.'))
 
 st.set_page_config(page_title="J&J Express wait times", page_icon="🛒")
 
